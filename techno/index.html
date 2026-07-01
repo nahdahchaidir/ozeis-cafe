@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ozeis Cafe | Crafted Coffee & Urban Sanctuary</title>
+  <meta name="description" content="Ozeis Cafe menyajikan kopi craft spesial, suasana modern-industrial yang edgy, dan tempat berkumpul kreatif terbaik di jantung kota.">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ozeis Cafe | Crafted Coffee & Urban Sanctuary">
+  <meta property="og:description" content="Sajian kopi craft spesial, suasana industrial estetik, dan ruang santai ternyaman bagi komunitas kreatif.">
+  <meta property="og:image" content="assets/logo.jpg">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="#" class="logo-link" aria-label="Halaman Utama Ozeis">
+        <img src="assets/logo.jpg" alt="Logo Cafe Ozeis" class="logo-img">
+        <span class="logo-text">Ozeis</span>
+      </a>
+      
+      <!-- Nav Links Wrapper for Mobile Drawer -->
+      <div class="nav-links-wrapper" id="navLinksWrapper">
+        <nav aria-label="Navigasi Utama">
+          <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#menu" class="nav-link">Menu</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#reserve" class="nav-link">Reserve</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <a href="#reserve" class="nav-btn">Book Table</a>
+      
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu Navigasi" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-tag">Aesthetic Urban Sanctuary</span>
+        <h1 class="hero-title">Crafted Coffee,<br><span class="text-primary-gradient">Edgy Vibes</span></h1>
+        <p class="hero-desc">Pertemuan antara seni seduh kopi artisanal dengan atmosfer modern-industrial yang berani. Ozeis adalah tempat di mana rasa berpadu dengan kreativitas tanpa batas.</p>
+        <div class="hero-cta">
+          <a href="#menu" class="btn btn-primary">Explore Menu</a>
+          <a href="#reserve" class="btn btn-outline">Book a Spot</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-logo-glow"></div>
+        <div class="hero-logo-frame">
+          <img src="assets/logo.jpg" alt="Logo Cafe Ozeis" class="hero-logo-main">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section reveal-on-scroll" id="about">
+    <div class="container about-grid">
+      <div class="about-content">
+        <div class="section-header">
+          <span class="section-tag">About Ozeis</span>
+          <h2 class="section-title">Lebih Dari Sekadar Secangkir Kopi</h2>
+          <p class="section-desc">Didirikan dengan visi untuk menyatukan komunitas kreatif di bawah satu atap yang estetik. Ozeis merancang setiap sudut ruangannya secara detail dengan nuansa industrial grunge yang bold.</p>
+        </div>
+        
+        <p>Bagi kami, membuat kopi adalah sebuah bentuk ekspresi seni. Dari pemilihan biji kopi berkualitas tinggi dari perkebunan terbaik hingga penyajian dengan teknik modern, kami berkomitmen memberikan petualangan rasa yang memukau bagi indra pengecap Anda.</p>
+        
+        <div class="about-features">
+          <div class="feature-card glass-panel">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Artisan Roasts</h3>
+            <p class="feature-desc">Biji kopi pilihan yang dipanggang secara presisi oleh roaster lokal.</p>
+          </div>
+          
+          <div class="feature-card glass-panel">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 22h20M4 22V4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v18"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Creative Space</h3>
+            <p class="feature-desc">Dirancang dengan pencahayaan hangat dan colokan melimpah untuk bekerja.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="about-visual">
+        <img src="assets/interior.png" alt="Suasana interior Ozeis Cafe dengan nuansa gelap dan lampu hangat" class="about-img" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="section reveal-on-scroll" id="menu">
+    <div class="container">
+      <div class="section-header" style="margin-inline: auto; text-align: center;">
+        <span class="section-tag">Taste of Ozeis</span>
+        <h2 class="section-title">Menu Utama Kami</h2>
+        <p class="section-desc">Pilihan sajian yang dikurasi khusus untuk menemani harimu.</p>
+      </div>
+
+      <!-- Full Menu Photo -->
+      <div class="menu-full-photo">
+        <img src="assets/menu.jpeg" alt="Menu Ozeis Cafe" class="menu-full-img" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Gallery Section -->
+  <section class="section reveal-on-scroll" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Atmosphere</span>
+        <h2 class="section-title">Galeri Ruang & Rasa</h2>
+        <p class="section-desc">Sebuah cuplikan kehangatan dan kesenian yang kami hadirkan untuk Anda setiap hari.</p>
+      </div>
+      
+      <div class="gallery-grid">
+        <div class="gallery-card">
+          <img src="assets/interior.png" alt="Suasana interior Ozeis Cafe" loading="lazy">
+          <div class="gallery-overlay">
+            <h3 class="gallery-title">Ruang Urban</h3>
+            <p class="gallery-subtitle">Atmosfer Modern-Industrial</p>
+          </div>
+        </div>
+        
+        <div class="gallery-card">
+          <img src="assets/footage1.jpeg" alt="Detail interior Ozeis Cafe" loading="lazy">
+          <div class="gallery-overlay">
+            <h3 class="gallery-title">Kesenian Seduh</h3>
+            <p class="gallery-subtitle">Latte Art & Crafting</p>
+          </div>
+        </div>
+        
+        <div class="gallery-card">
+          <img src="assets/luarcafe.jpeg" alt="Tampilan luar Ozeis Cafe" loading="lazy">
+          <div class="gallery-overlay">
+            <h3 class="gallery-title">Tampilan Depan</h3>
+            <p class="gallery-subtitle">Eksterior Ozeis Cafe</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation Section -->
+  <section class="section reveal-on-scroll" id="reserve">
+    <div class="container reserve-grid">
+      <div class="reserve-info">
+        <div class="section-header" style="margin-bottom: 2rem;">
+          <span class="section-tag">Booking</span>
+          <h2 class="section-title">Pesan Tempat Anda</h2>
+          <p class="section-desc">Hindari antrean dan amankan ruang kreatif Anda untuk rapat, kumpul komunitas, atau sekadar bekerja santai.</p>
+        </div>
+        
+        <div class="info-item">
+          <div class="info-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+          </div>
+          <div class="info-content">
+            <h4>Jam Reservasi</h4>
+            <p>Setiap Hari: 10.00 - 22.00 WIB</p>
+          </div>
+        </div>
+        
+        <div class="info-item">
+          <div class="info-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+          <div class="info-content">
+            <h4>Hubungi Kami</h4>
+            <p>+62 812-3456-7890 (WhatsApp)</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <div class="info-content">
+            <h4>Alamat Fisik</h4>
+            <p>Ruko Flavour Walk Citra Garden D12 - D15</p>
+            <p style="margin-top: 0.5rem;">
+              <a href="https://maps.app.goo.gl/DCS7v23b8YtguTvB8" target="_blank" rel="noopener" style="color: var(--color-primary-hover); border-bottom: 1px solid var(--color-primary);">
+                📍 Buka di Google Maps
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Jam Operasional -->
+        <div class="info-item">
+          <div class="info-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+          </div>
+          <div class="info-content">
+            <h4>Jam Operasional</h4>
+            <p><strong>08.00 - 24.00</strong> (Setiap Hari)</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="reserve-form-panel glass-panel">
+        <form class="reserve-form" id="reservationForm" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">Nama Lengkap</label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="Nama Anda" required minlength="3">
+          </div>
+          
+          <div class="form-group">
+            <label for="email" class="form-label">Alamat Email</label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="name@domain.com" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="phone" class="form-label">Nomor WhatsApp</label>
+            <input type="tel" id="phone" name="phone" class="form-input" placeholder="0812xxxxxx" required pattern="^08[0-9]{8,11}$">
+          </div>
+          
+          <div class="form-group">
+            <label for="guests" class="form-label">Jumlah Tamu</label>
+            <input type="number" id="guests" name="guests" class="form-input" min="1" max="20" value="2" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="date" class="form-label">Pilih Tanggal</label>
+            <input type="date" id="date" name="date" class="form-input" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="time" class="form-label">Pilih Jam</label>
+            <input type="time" id="time" name="time" class="form-input" min="10:00" max="21:30" required>
+          </div>
+          
+          <div class="form-group full-width">
+            <label for="notes" class="form-label">Catatan Tambahan (Opsional)</label>
+            <textarea id="notes" name="notes" class="form-input" placeholder="Beri tahu kami kebutuhan khusus Anda (misalnya: colokan listrik, sudut tenang, ulang tahun)"></textarea>
+          </div>
+          
+          <div class="form-submit-container">
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Amankan Meja Sekarang</button>
+            <div class="form-message" id="formStatusMessage" role="alert"></div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="assets/logo.jpg" alt="Logo Cafe Ozeis" class="footer-logo-img">
+          <span class="footer-logo-text">Ozeis</span>
+        </div>
+        <p class="footer-desc">Menyajikan rasa kopi craft terbaik di dalam ruang industrial urban yang edgy dan hangat.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/_ozeis_/" target="_blank" rel="noopener" class="social-icon" aria-label="Instagram Cafe Ozeis">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="TikTok Cafe Ozeis">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+            </svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="WhatsApp Cafe Ozeis">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+      
+      <div>
+        <h3 class="footer-links-title">Quick Links</h3>
+        <ul class="footer-links">
+          <li class="footer-link-item"><a href="#home">Home</a></li>
+          <li class="footer-link-item"><a href="#about">About</a></li>
+          <li class="footer-link-item"><a href="#menu">Menu</a></li>
+          <li class="footer-link-item"><a href="#gallery">Gallery</a></li>
+          <li class="footer-link-item"><a href="#reserve">Reserve</a></li>
+        </ul>
+      </div>
+      
+      <div>
+        <h3 class="footer-links-title">Jam Operasional</h3>
+        <div class="footer-hours-grid">
+          <span class="hours-day">Setiap Hari</span>
+          <span>08.00 - 24.00 WIB</span>
+          <span class="hours-day" style="grid-column: span 2; margin-top: 0.5rem;">📍 Ruko Flavour Walk Citra Garden D12 - D15</span>
+          <span style="grid-column: span 2;">
+            <a href="https://maps.app.goo.gl/DCS7v23b8YtguTvB8" target="_blank" rel="noopener" style="color: var(--color-primary-hover);">
+              🗺️ Buka di Google Maps
+            </a>
+          </span>
+        </div>
+        <p style="margin-top: 1rem; font-size: 0.85rem; color: var(--color-text-muted);">
+          *Dapur tutup 45 menit sebelum jam operasional berakhir.
+        </p>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Ozeis Cafe. Hak Cipta Dilindungi.</span>
+      <span>Designed with Passion</span>
+    </div>
+  </footer>
+
+  <!-- Script File -->
+  <script src="script.js"></script>
+</body>
+</html>
